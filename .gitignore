@@ -1,0 +1,6 @@
+# Python 运行时产物
+__pycache__/
+*.pyc
+
+# 程序运行生成的数据文件
+data.json
