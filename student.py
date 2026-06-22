@@ -22,7 +22,7 @@ class Student:
             return "C"
         if self.score >= 60:
             return "D"
-        return "F"
+        return "F"  # C4分支: 修改不及格等级返回值
 
     def to_dict(self) -> dict:
         """序列化为字典，便于持久化。"""

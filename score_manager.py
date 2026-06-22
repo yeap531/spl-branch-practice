@@ -36,7 +36,7 @@ class ScoreManager:
         if not self._students:
             return 0.0
         total = sum(s.score for s in self._students.values())
-        return round(total / len(self._students), 2)
+        return round(total / len(self._students), 2)  # C4分支: 平均分保留2位小数
 
     def highest(self) -> Student | None:
         """返回成绩最高的学生。"""
