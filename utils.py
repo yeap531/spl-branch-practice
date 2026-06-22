@@ -22,3 +22,5 @@ def format_table(rows: list[tuple]) -> str:
         cells = [str(cell).ljust(width) for cell, width in zip(row, widths)]
         lines.append("  ".join(cells))
     return "\n".join(lines)
+
+# B3 分支修改: 在 utils.py 末尾追加注释
