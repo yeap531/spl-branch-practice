@@ -39,3 +39,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# B2 分支修改: 在 main.py 末尾追加注释
